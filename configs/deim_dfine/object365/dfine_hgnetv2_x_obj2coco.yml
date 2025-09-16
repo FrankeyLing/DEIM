@@ -1,3 +1,4 @@
+# configs/deim_dfine/object365/dfine_hgnetv2_x_obj2coco.yml
 __include__: [
   '../../dataset/coco_detection.yml',
   '../../runtime.yml',

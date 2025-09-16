@@ -1,3 +1,4 @@
+# engine/deim/__init__.py
 """
 DEIM: DETR with Improved Matching for Fast Convergence
 Copyright (c) 2024 The DEIM Authors. All Rights Reserved.

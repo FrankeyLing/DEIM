@@ -1,3 +1,4 @@
+# configs/deim_rtdetrv2/deim_r50vd_60e_coco.yml
 __include__: [
   './rtdetrv2_r50vd_6x_coco.yml',
   '../base/rt_deim.yml',

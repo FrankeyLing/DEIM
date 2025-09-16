@@ -1,3 +1,4 @@
+# configs/deim_rtdetrv2/rtdetrv2_r18vd_120e_coco.yml
 __include__: [
   '../dataset/coco_detection.yml',
   '../runtime.yml',

@@ -1,3 +1,4 @@
+# configs/deim_dfine/object365/deim_hgnetv2_x_obj2coco_24e.yml
 __include__: [
   './dfine_hgnetv2_x_obj2coco.yml',
   '../../base/deim.yml'

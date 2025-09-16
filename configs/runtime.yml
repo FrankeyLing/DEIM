@@ -1,3 +1,4 @@
+# configs/runtime.yml
 print_freq: 100
 output_dir: './logs'
 checkpoint_freq: 12

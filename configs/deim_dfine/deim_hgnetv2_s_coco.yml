@@ -1,3 +1,4 @@
+# configs/deim_dfine/deim_hgnetv2_s_coco.yml
 __include__: [
   './dfine_hgnetv2_s_coco.yml',
   '../base/deim.yml'
